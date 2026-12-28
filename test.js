@@ -400,6 +400,12 @@ describe('metalsmith collections paginate', function () {
     var files = {}
     var metalsmith = instance({})
 
+    it('should skip a missing collection when requested', function (done) {
+      return paginate({
+        'collections.articles': { skipMissing: true }
+      })(files, metalsmith, done)
+    })
+
     it('should error when the collection does not exist', function (done) {
       return paginate({
         articles: {

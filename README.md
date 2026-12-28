@@ -74,6 +74,7 @@ metalsmith.use(pagination({
 * **pageMetadata** The metadata to merge with every page.
 * **noPageOne** Set to true to disable rendering of page one, useful in conjunction with first (default: `false`).
 * **groupBy** Set the grouping algorithm manually (default: paginated by `perPage`). Useful for paginating by other factors, like year published (E.g. `date.getFullYear()`).
+* **skipMissing** Skip this collection if its metadata is missing. By default a missing collection produces an error.
 * **empty** Allows empty pages for collections. This will also be used as the `file` passed to `groupBy` to get the page name.
 * **template** The template metadata for [metalsmith-templates](https://npmjs.org/package/metalsmith-templates).
 * **layout** The layout metadata for [metalsmith-layouts](https://npmjs.org/package/metalsmith-layouts).
