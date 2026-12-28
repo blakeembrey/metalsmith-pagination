@@ -34,6 +34,8 @@ module.exports = function (options) {
       } catch (error) {}
 
       if (!collection) {
+        if (pageOptions.skipMissing) return true
+
         done(new TypeError('Collection not found (' + name + ')'))
 
         return false
